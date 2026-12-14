@@ -1,0 +1,4 @@
+.bolsaTotal .linea{
+    display: flex;
+    flex-direction: row;
+}
