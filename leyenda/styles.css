@@ -1,0 +1,33 @@
+.selfSelector{
+    border: 1px solid orange;
+}
+.selector-target{
+    border: 1px solid black;
+}
+.turnOf{
+    border: 2px solid greenyellow;
+}
+.selector-target:hover{
+    cursor: pointer;
+}
+.selector:hover{
+    cursor: pointer;
+}
+
+.areaVis{
+   display: flex;
+   flex-direction: row; 
+}
+.visAl{
+    display: flex;
+   flex-direction: row; 
+}
+.visEn{
+    display: flex;
+   flex-direction: row; 
+}
+
+.infoAlEn{
+    display: flex;
+   flex-direction: row; 
+}
